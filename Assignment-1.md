@@ -1,5 +1,5 @@
 # Note
-**Please read the *Assignment Instructions* wiki page before you begin.** 
+**Please read the [*Assignment Instructions*](https://github.com/vcg-uvic/csc205/wiki/Assignment-Instructions) wiki page before you begin.** 
 
 # Tasks
 ## (1 Mark) Loading a Text File
