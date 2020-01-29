@@ -70,3 +70,11 @@ These pages in particular may be helpful:
  - [`functions`](https://docs.python.org/3.6/library/functions.html)
 
 The ability to read technical documentation and identify relevant information is a critical skill in computer programming.
+
+# Data for Grading
+
+    canvas 950 440
+    polyfill 10 10 50 90 90 10 10 10
+    line 2 20 20 80 43
+    polyline 1 30 30 50 40 80 20
+    circle 3 10 50 50
