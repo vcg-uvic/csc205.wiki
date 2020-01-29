@@ -20,6 +20,8 @@ Implement code that responds to user input and interactively draws filled polygo
  - The most recently added vertex should always move to follow the mouse.
  - When the user double-left-clicks, place a vertex then start a new empty polygon.
 
+Please also watch the video demo attached to the assignment on connex.
+
 # Resources
 
 Unfortunately, OpenCV does not have as nice of API documentation for its python bindings as the python standard library does. These tutorial pages should help though:
