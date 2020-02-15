@@ -10,6 +10,8 @@ Add four block objects to `obj_list` as walls so that the ball will appear to bo
 
 Implement the `draw()` method for the case where `self.obj_type == "ball"`.
 
+**Note:** You will need to set a position and velocity in the `init()` function before you draw so that you have a position to draw the ball at, otherwise you will get NaN errors.
+
 ## (1 mark) Draw an arrow
 
 When the mouse is being pressed, draw an arrow from the point `(INIT_X, INIT_Y)` to `(CUR_X, CUR_Y)`.
