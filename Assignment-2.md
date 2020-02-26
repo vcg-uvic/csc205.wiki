@@ -28,3 +28,11 @@ Unfortunately, OpenCV does not have as nice of API documentation for its python 
 
  - [Image Display](https://docs.opencv.org/4.2.0/dc/d2e/tutorial_py_image_display.html)
  - [Drawing Functions](https://docs.opencv.org/4.2.0/dc/da5/tutorial_py_drawing_functions.html)
+
+# Data for Grading
+
+    canvas 800 600
+    circle 3 10 50 50
+    line 5 10 10 200 10
+    polyline 3 70 20 30 90 40 20 110 95
+    polyfill 100 100 30 70 90 20 10 10 25 78
