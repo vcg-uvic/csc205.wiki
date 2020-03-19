@@ -1,8 +1,8 @@
 # Submission and Grading
 
-~~Assignments will be graded in the lab session following the session they were introduced in.
-You should come to the lab with your code ready to demonstrate to the marker.
-After marking, you will be asked to~~ **submit your code on Connex**. 
+**Assignments will be graded** ~~in the lab session following the session they were introduced in.
+You should come to the lab with your code ready to demonstrate to the marker.~~
+**After** ~~marking,~~ **you** ~~will be asked to~~ **submit your code on Connex**. 
 
 # Code
 
@@ -18,8 +18,8 @@ tools available to automatically do this for you.
 # Late Submission/Grading
 
 ~~In most cases, late assignments will not be accepted without prior arrangement.~~
-If you are unable to complete your work ~~or attend a lab session~~ because of illness
-or family affliction, please contact the course instructor as soon as possible.
+**If you are unable to complete your work** ~~or attend a lab session~~ **because of illness
+or family affliction, please contact the course instructor as soon as possible.**
 
 # Open Source Code Policy
 
